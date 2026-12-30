@@ -1,5 +1,7 @@
 # Hotel Management System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Hotel management system in C# and .NET — source code, local demo and automated tests.**
 
