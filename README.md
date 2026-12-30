@@ -1,5 +1,11 @@
 # Hotel Management System
 
+<!-- DS9-discovery -->
+**Hotel management system in C# and .NET — source code, local demo and automated tests.**
+
+Hotel room reservations, room availability, overlapping booking rejection and stay price calculation. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A room can't be booked twice for the same night.**
 
